@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biraz Huzur 🌻</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f5ed;
+    font-family: Georgia, serif;
+    overflow: hidden;
+    position: relative;
+}
+
+.sunflower {
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    right: -130px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.17;
+    background-image: url("https://images.unsplash.com/photo-1597848212624-e6d7f3f7e5a2?w=1000");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 30px;
+    animation: appear 2s ease;
+}
+
+h1 {
+    color: #625744;
+    font-size: clamp(28px, 5vw, 43px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+p {
+    color: #827967;
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #b7a989;
+    color: #78694e;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #e9dfc9;
+    transform: translateY(-3px);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .sunflower {
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.22;
+    background-image: url("aycicegi.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="sunflower"></div>
+
+<div class="content">
+    <h1>Bugün sana küçük bir huzur bırakmak istedim.</h1>
+
+    <p>
+        Hiçbir şey düşünmek zorunda değilsin.<br>
+        Sadece biraz gülümse ve kendine iyi davran.
+    </p>
+
+  <button onclick="window.location.href='iki.html'">
+Biraz daha ilerle →
+</button>
+</div>
+
+</body>
+</html>
